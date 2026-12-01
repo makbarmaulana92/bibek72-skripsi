@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Poppins', sans-serif;
+
+    /* Warna dasar Bibek72 - diambil dari mockup Lampiran 10 proposal */
+    --color-primary: #FD761A;
+    --color-primary-hover: #D9560A;
+    --color-secondary: #64748B;
+    --color-success: #22C55E;
+
+    /* Ramp oranye disamakan dengan mockup:
+       600 = warna utama navbar/tombol (#FD761A)
+       800 = oranye pekat gradien hero (#AE3D01) */
+    --color-orange-500: #FD8534;
+    --color-orange-600: #FD761A;
+    --color-orange-700: #D9560A;
+    --color-orange-800: #AE3D01;
+}
